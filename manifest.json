@@ -1,0 +1,14 @@
+{
+  "name": "Falar PT — B1 naar C2",
+  "short_name": "Falar PT",
+  "description": "200 Portugese zinnen voor het dagelijks leven (B1) plus 80 grammatica- en nuance-oefeningen voor B2/C2.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f0f1a",
+  "theme_color": "#0f0f1a",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
